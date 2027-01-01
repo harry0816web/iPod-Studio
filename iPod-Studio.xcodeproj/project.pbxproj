@@ -1,0 +1,294 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		100000000000000000000001 /* iPodSimApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000001 /* iPodSimApp.swift */; };
+		100000000000000000000002 /* DeckView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000002 /* DeckView.swift */; };
+		100000000000000000000003 /* SpotifyRemote.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000003 /* SpotifyRemote.swift */; };
+		100000000000000000000004 /* SpotifyPlaylist.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000004 /* SpotifyPlaylist.swift */; };
+		100000000000000000000005 /* SpotifyiOS.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 200000000000000000000005 /* SpotifyiOS.xcframework */; };
+		100000000000000000000006 /* SpotifyiOS.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 200000000000000000000005 /* SpotifyiOS.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		100000000000000000000007 /* DeckRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000008 /* DeckRouter.swift */; };
+		100000000000000000000008 /* ClickWheelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000009 /* ClickWheelView.swift */; };
+		100000000000000000000009 /* CameraController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000010 /* CameraController.swift */; };
+		100000000000000000000010 /* CameraView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000011 /* CameraView.swift */; };
+		100000000000000000000011 /* IPodScreenView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000012 /* IPodScreenView.swift */; };
+		100000000000000000000012 /* SpotifySettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000013 /* SpotifySettingsView.swift */; };
+		100000000000000000000013 /* PhotoBrowser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000014 /* PhotoBrowser.swift */; };
+		100000000000000000000014 /* DeckDisplay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000015 /* DeckDisplay.swift */; };
+		100000000000000000000015 /* SpotifyLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000016 /* SpotifyLibrary.swift */; };
+		100000000000000000000016 /* CoverBrowser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000017 /* CoverBrowser.swift */; };
+		100000000000000000000017 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000018 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		400000000000000000000003 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				100000000000000000000006 /* SpotifyiOS.xcframework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		200000000000000000000001 /* iPodSimApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iPodSimApp.swift; sourceTree = "<group>"; };
+		200000000000000000000002 /* DeckView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeckView.swift; sourceTree = "<group>"; };
+		200000000000000000000003 /* SpotifyRemote.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpotifyRemote.swift; sourceTree = "<group>"; };
+		200000000000000000000004 /* SpotifyPlaylist.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpotifyPlaylist.swift; sourceTree = "<group>"; };
+		200000000000000000000005 /* SpotifyiOS.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = SpotifyiOS.xcframework; path = Vendor/SpotifyiOS.xcframework; sourceTree = SOURCE_ROOT; };
+		200000000000000000000006 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		200000000000000000000007 /* iPod-Studio.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = "iPod-Studio.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		200000000000000000000008 /* DeckRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeckRouter.swift; sourceTree = "<group>"; };
+		200000000000000000000009 /* ClickWheelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClickWheelView.swift; sourceTree = "<group>"; };
+		200000000000000000000010 /* CameraController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraController.swift; sourceTree = "<group>"; };
+		200000000000000000000011 /* CameraView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraView.swift; sourceTree = "<group>"; };
+		200000000000000000000012 /* IPodScreenView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IPodScreenView.swift; sourceTree = "<group>"; };
+		200000000000000000000013 /* SpotifySettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpotifySettingsView.swift; sourceTree = "<group>"; };
+		200000000000000000000014 /* PhotoBrowser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoBrowser.swift; sourceTree = "<group>"; };
+		200000000000000000000015 /* DeckDisplay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeckDisplay.swift; sourceTree = "<group>"; };
+		200000000000000000000016 /* SpotifyLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpotifyLibrary.swift; sourceTree = "<group>"; };
+		200000000000000000000017 /* CoverBrowser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoverBrowser.swift; sourceTree = "<group>"; };
+		200000000000000000000018 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		400000000000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				100000000000000000000005 /* SpotifyiOS.xcframework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		300000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				300000000000000000000002 /* iPod-Studio */,
+				200000000000000000000005 /* SpotifyiOS.xcframework */,
+				300000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		300000000000000000000002 /* iPod-Studio */ = {
+			isa = PBXGroup;
+			children = (
+				200000000000000000000001 /* iPodSimApp.swift */,
+				200000000000000000000002 /* DeckView.swift */,
+				200000000000000000000012 /* IPodScreenView.swift */,
+				200000000000000000000013 /* SpotifySettingsView.swift */,
+				200000000000000000000014 /* PhotoBrowser.swift */,
+				200000000000000000000015 /* DeckDisplay.swift */,
+				200000000000000000000003 /* SpotifyRemote.swift */,
+				200000000000000000000004 /* SpotifyPlaylist.swift */,
+				200000000000000000000016 /* SpotifyLibrary.swift */,
+				200000000000000000000017 /* CoverBrowser.swift */,
+				200000000000000000000018 /* Assets.xcassets */,
+				200000000000000000000008 /* DeckRouter.swift */,
+				200000000000000000000009 /* ClickWheelView.swift */,
+				200000000000000000000010 /* CameraController.swift */,
+				200000000000000000000011 /* CameraView.swift */,
+				200000000000000000000006 /* Info.plist */,
+			);
+			path = "iPod-Studio";
+			sourceTree = "<group>";
+		};
+		300000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				200000000000000000000007 /* iPod-Studio.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		500000000000000000000001 /* iPod-Studio */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 700000000000000000000002 /* Build configuration list for PBXNativeTarget "iPod-Studio" */;
+			buildPhases = (
+				400000000000000000000001 /* Sources */,
+				400000000000000000000002 /* Frameworks */,
+				400000000000000000000004 /* Resources */,
+				400000000000000000000003 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "iPod-Studio";
+			productName = "iPod-Studio";
+			productReference = 200000000000000000000007 /* iPod-Studio.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		500000000000000000000002 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+			};
+			buildConfigurationList = 700000000000000000000001 /* Build configuration list for PBXProject "iPod-Studio" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "zh-Hant";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				"zh-Hant",
+				en,
+				Base,
+			);
+			mainGroup = 300000000000000000000001;
+			productRefGroup = 300000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				500000000000000000000001 /* iPod-Studio */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		400000000000000000000004 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				100000000000000000000017 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		400000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				100000000000000000000001 /* iPodSimApp.swift in Sources */,
+				100000000000000000000002 /* DeckView.swift in Sources */,
+				100000000000000000000003 /* SpotifyRemote.swift in Sources */,
+				100000000000000000000004 /* SpotifyPlaylist.swift in Sources */,
+				100000000000000000000015 /* SpotifyLibrary.swift in Sources */,
+				100000000000000000000016 /* CoverBrowser.swift in Sources */,
+				100000000000000000000007 /* DeckRouter.swift in Sources */,
+				100000000000000000000008 /* ClickWheelView.swift in Sources */,
+				100000000000000000000009 /* CameraController.swift in Sources */,
+				100000000000000000000010 /* CameraView.swift in Sources */,
+				100000000000000000000011 /* IPodScreenView.swift in Sources */,
+				100000000000000000000012 /* SpotifySettingsView.swift in Sources */,
+				100000000000000000000013 /* PhotoBrowser.swift in Sources */,
+				100000000000000000000014 /* DeckDisplay.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		600000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		600000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		600000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iPod-Studio/Info.plist";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "app.ipod-sim.studio";
+				PRODUCT_MODULE_NAME = iPodSim;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		600000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iPod-Studio/Info.plist";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "app.ipod-sim.studio";
+				PRODUCT_MODULE_NAME = iPodSim;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		700000000000000000000001 /* Build configuration list for PBXProject "iPod-Studio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				600000000000000000000001 /* Debug */,
+				600000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		700000000000000000000002 /* Build configuration list for PBXNativeTarget "iPod-Studio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				600000000000000000000003 /* Debug */,
+				600000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 500000000000000000000002 /* Project object */;
+}

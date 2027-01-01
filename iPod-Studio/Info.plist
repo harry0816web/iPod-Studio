@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>iPod-Studio</string>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLName</key>
+			<string>$(PRODUCT_BUNDLE_IDENTIFIER).spotify</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>ipod-studio-6s</string>
+			</array>
+		</dict>
+	</array>
+	<key>LSApplicationQueriesSchemes</key>
+	<array>
+		<string>spotify</string>
+	</array>
+	<key>NSCameraUsageDescription</key>
+	<string>允許 iPod-Studio 使用相機拍照。</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>允許 iPod-Studio 將拍攝的照片儲存至 iPod-Sim 相簿。</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>允許 iPod-Studio 建立專屬相簿、儲存拍攝的照片，並瀏覽 iPod-Sim 相簿。</string>
+	<key>PHPhotoLibraryPreventAutomaticLimitedAccessAlert</key>
+	<true/>
+	<key>UILaunchScreen</key>
+	<dict/>
+	<key>UIStatusBarHidden</key>
+	<true/>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+	</array>
+</dict>
+</plist>
